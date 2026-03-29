@@ -3,7 +3,7 @@
 ## General
 
 ### Is Gate really free?
-Yes. Gate is MIT licensed, runs 100% locally, and has no paid tiers, no telemetry, and no accounts. It never phones home.
+Yes. Gate is Apache 2.0 licensed (with patent protection), runs 100% locally, and has no paid tiers, no telemetry, and no accounts. It never phones home.
 
 ### How does Gate compare to Gitleaks / TruffleHog?
 Gate is the only free tool that auto-fixes findings, provides interactive remediation, generates compliance reports, and includes incident response workflows. See the [comparison table](https://github.com/penumbraforge/gate#what-makes-gate-different) in the README.
