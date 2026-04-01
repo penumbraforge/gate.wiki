@@ -1,11 +1,11 @@
 # Secret Detection
 
-Gate uses a dual detection approach: **pattern matching** (146 rules) and **entropy analysis**.
+Gate uses a dual detection approach: **pattern matching** (148 rules) and **entropy analysis**.
 
 ## Detection Pipeline
 
 1. **File Input** -- reads file content line by line
-2. **Pattern Matching** -- tests each line against 78 built-in regex rules + 68 FORTRESS rules from `rules.json`
+2. **Pattern Matching** -- tests each line against 80 built-in regex rules + 68 FORTRESS rules from `rules.json`
 3. **Entropy Analysis** -- detects random-looking strings in quoted values (Shannon entropy)
 4. **Deduplication** -- when multiple rules match the same location, keeps the highest-severity match
 5. **Ignore Filtering** -- applies `.gateignore` patterns and inline suppression comments
@@ -13,7 +13,7 @@ Gate uses a dual detection approach: **pattern matching** (146 rules) and **entr
 
 ## Rule Categories
 
-### Built-in Rules (78)
+### Built-in Rules (80)
 
 | Category | Examples | Count |
 |----------|----------|-------|

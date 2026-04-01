@@ -12,7 +12,7 @@ Gate catches secrets before they're committed, verifies if they're live, and aut
 - [[Configuration]] -- `.gaterc` and `.gateignore` setup
 
 ### Core Features
-- [[Secret Detection]] -- 146 detection rules, entropy analysis, and custom rules
+- [[Secret Detection]] -- 148 detection rules, entropy analysis, and custom rules
 - [[Auto-Fix Engine]] -- Extract secrets to `.env` across 9 languages
 - [[Credential Verification]] -- Check if detected secrets are live
 - [[Interactive Remediation]] -- Single-keypress fix, vault, or ignore per finding

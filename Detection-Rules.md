@@ -1,8 +1,8 @@
 # Detection Rules
 
-Gate ships with 146 detection rules: 78 built-in rules compiled into the scanner and 68 FORTRESS rules loaded from `rules.json`.
+Gate ships with 148 detection rules: 80 built-in rules compiled into the scanner and 68 FORTRESS rules loaded from `rules.json`.
 
-## Built-in Rules (78)
+## Built-in Rules (80)
 
 These are compiled directly into `src/cli/rules.js` and cannot be disabled without code changes.
 

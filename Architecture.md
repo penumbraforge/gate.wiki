@@ -8,7 +8,7 @@ Gate is a pure JavaScript CLI tool with zero runtime dependencies beyond `js-yam
 bin/gate.js                 CLI entry point, command routing, argument parsing
 src/cli/
   scanner.js                Core scanning engine (pattern matching + entropy)
-  rules.js                  78 built-in detection rules + rules.json loader
+  rules.js                  80 built-in detection rules + rules.json loader
   config.js                 .gaterc config file loader (YAML/JSON)
   ignore.js                 .gateignore pattern matching (glob + rule-scoped)
   output.js                 Terminal formatting (color, severity, code context)
@@ -58,7 +58,7 @@ Input files
 
 ## Performance Design
 
-- **Regex caching**: All 146 rule patterns are compiled once and reused with `lastIndex` reset per line
+- **Regex caching**: All 148 rule patterns are compiled once and reused with `lastIndex` reset per line
 - **Early exit**: Binary files, oversized files, and ignored paths are skipped before reading
 - **Bottom-up fixing**: When auto-fixing multiple secrets in one file, findings are processed from the last line upward to prevent line number drift
 - **Git integration**: Uses `execFileSync` (no shell) for all git operations to prevent command injection
