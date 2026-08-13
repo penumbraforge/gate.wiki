@@ -1,47 +1,7 @@
 # Installation
 
-## Zero-Install (npx)
+Gate's documentation moved to the Penumbra Forge site so there is one canonical, always-current home:
 
-```bash
-npx @penumbraforge/gate
-```
+**→ [https://penumbraforge.com/gate/wiki/getting-started/](https://penumbraforge.com/gate/wiki/getting-started/)**
 
-This runs Gate without installing it globally. On first run in a git repo, it automatically installs the pre-commit hook and scans your repo.
-
-## npm (Global)
-
-```bash
-npm install -g @penumbraforge/gate
-```
-
-Then run `gate` from any directory.
-
-## From Source
-
-```bash
-git clone https://github.com/penumbraforge/gate.git
-cd gate
-npm install
-node bin/gate.js scan --all
-```
-
-## Requirements
-
-- **Node.js 18+** (the only runtime requirement)
-- **Git** (for hook installation and history scanning)
-- No database, no server, no accounts, no API keys
-
-## Verifying Installation
-
-```bash
-gate version    # Shows version and rule count
-gate status     # Shows hook status, config, and last scan
-```
-
-## Updating
-
-```bash
-gate update     # Self-update to latest version
-```
-
-Or manually: `npm install -g @penumbraforge/gate@latest`
+This wiki is kept as a redirect stub only.
